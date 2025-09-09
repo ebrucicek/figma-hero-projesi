@@ -1,0 +1,1 @@
+# Hero (Figma) Projesi Bu Repo'da
